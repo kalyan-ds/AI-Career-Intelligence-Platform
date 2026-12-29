@@ -20,6 +20,14 @@ An AI-powered career preparation platform that helps candidates:
 
 ✅ Generate interview reports & certificates
 
+## Try a practice session
+
+1. Use a sample résumé with personal details removed. Review the extracted skills and compare them with your target role.
+2. Pick a role and difficulty. Answer one question by voice or text.
+3. Review the feedback and use the progress dashboard to choose what to practice next.
+
+Treat scores as practice feedback. They do not establish a candidate’s likelihood of being hired.
+
 ## 🌐 Live Demo
 
 🚀 Try the application here:
@@ -181,7 +189,7 @@ An AI-powered career preparation platform that helps candidates analyze resumes,
 ## 📂 Project Structure
 
 ```text
-AI_Interview_Simulator/
+AI-Career-Intelligence-Platform/
 
 ├── app/
 │   ├── pages/
@@ -206,20 +214,20 @@ AI_Interview_Simulator/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
-cd AI_Interview_Simulator
+git clone https://github.com/kalyan-ds/AI-Career-Intelligence-Platform.git
+cd AI-Career-Intelligence-Platform
 ```
 
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Run the application:
 
 ```bash
-streamlit run app/app.py
+python -m streamlit run app/app.py
 ```
 
 ---
